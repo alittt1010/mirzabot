@@ -4591,6 +4591,9 @@ ID пользователя : %s
                 'productTomanUnit' => 'Отмена',
                 'productUnlimitedLabel' => 'Описание',
                 'productLimitIp' => 'Лимит одновременных IP (0 = без ограничения; сервисы x-ui)',
+                'productLimitHwid' => 'Лимит HWID (0 = без ограничения; сервисы 3x-ui)',
+                'productLimitHwidInvalid' => 'Лимит HWID должен быть целым числом от 0 до 2147483647.',
+
                 'productVolumeGbSuffix' => 'Объём (ГБ)',
                 'productZeroValue' => '۰',
                 'productsHeading' => 'Зарегистрированный продукт',
