@@ -89,8 +89,7 @@ function xui_notify_missing_inbounds($panel, array $missing)
         error_log('xui missing inbound notice failed: ' . $e->getMessage());
     }
 }
-function addClient($panel, $usernameac, $Expire, $subId, $Total, $inboundid, $name_product, $note = "", $limitIp = 0)
-{
+function addClient($panel, $usernameac, $Expire, $subId, $Total, $inboundid, $name_product, $note = "", $limitIp = 0, int $limitHwid = 0)
     if ($name_product == "usertest") {
         if ($panel['on_hold_test'] == "1") {
             if ($Expire == 0) {
@@ -126,6 +125,10 @@ function addClient($panel, $usernameac, $Expire, $subId, $Total, $inboundid, $na
     if (intval($limitIp) > 0) {
         $data["limitIp"] = intval($limitIp);
     }
+    if ($limitHwid > 0) {
+        $data['limitHwid'] = $limitHwid;
+    }
+
     $inboundIds = json_decode($inboundid, true);
     $url = $panel['url_panel'] . '/panel/api/clients/add';
     $headers = array(
