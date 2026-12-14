@@ -4591,6 +4591,9 @@ We hope you had a good experience with the ease and speed of your service. If yo
                 'productTomanUnit' => 'Cancel',
                 'productUnlimitedLabel' => 'Description',
                 'productLimitIp' => 'Simultaneous IP limit (0 = unlimited; x-ui services)',
+                'productLimitHwid' => 'HWID limit (0 = unlimited; 3x-ui services)',
+                'productLimitHwidInvalid' => 'The HWID limit must be a whole number from 0 to 2147483647.',
+
                 'productVolumeGbSuffix' => 'Volume (GB)',
                 'productZeroValue' => '۰',
                 'productsHeading' => 'Registered product',
